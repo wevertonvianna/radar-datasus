@@ -1,0 +1,14 @@
+[project]
+name = "radar-dados-publicos"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=1.5.6",
+    "pandas>=2.3.3",
+    "plotly>=7.3.0",
+    "pyarrow>=26.0.1",
+    "pysus>=2.12.4",
+    "streamlit>=1.69.0",
+]
